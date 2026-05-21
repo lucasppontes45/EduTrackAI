@@ -192,7 +192,7 @@
     "id": 3784600,
     "type": "api_endpoint",
     "path": "apis/application_data_persistence/3784600_subjects_subjects_id_PATCH.xs",
-    "status": "unchanged",
+    "status": "changed",
     "staged": false,
     "sha256": "acbc9ebdd08bf2e863804fd199f132489d385fa0a2b8e5a3dd213326c67ad135",
     "original": "Ly8gRWRpdCBzdWJqZWN0cyByZWNvcmQKcXVlcnkgInN1YmplY3RzL3tzdWJqZWN0c19pZH0iIHZlcmI9UEFUQ0ggewogIGFwaV9ncm91cCA9ICJBcHBsaWNhdGlvbiBkYXRhIHBlcnNpc3RlbmNlIgoKICBpbnB1dCB7CiAgICBpbnQgc3ViamVjdHNfaWQ/IGZpbHRlcnM9bWluOjEKICAgIGRibGluayB7CiAgICAgIHRhYmxlID0gInN1YmplY3RzIgogICAgfQogIH0KCiAgc3RhY2sgewogICAgdXRpbC5nZXRfcmF3X2lucHV0IHsKICAgICAgZW5jb2RpbmcgPSAianNvbiIKICAgICAgZXhjbHVkZV9taWRkbGV3YXJlID0gZmFsc2UKICAgIH0gYXMgJHJhd19pbnB1dAogIAogICAgZGIucGF0Y2ggc3ViamVjdHMgewogICAgICBmaWVsZF9uYW1lID0gImlkIgogICAgICBmaWVsZF92YWx1ZSA9ICRpbnB1dC5zdWJqZWN0c19pZAogICAgICBkYXRhID0gYCRpbnB1dHxwaWNrOigkcmF3X2lucHV0fGtleXMpYHxmaWx0ZXJfbnVsbHxmaWx0ZXJfZW1wdHlfdGV4dAogICAgfSBhcyAkc3ViamVjdHMKICB9CgogIHJlc3BvbnNlID0gJHN1YmplY3RzCn0="
@@ -201,7 +201,7 @@
     "id": 3784598,
     "type": "api_endpoint",
     "path": "apis/application_data_persistence/3784598_subjects_GET.xs",
-    "status": "unchanged",
+    "status": "changed",
     "staged": false,
     "sha256": "2ec520c3d3ea8e3506575c773aef7183a012e9f411068f071c9665e05ef45a36",
     "original": "Ly8gUXVlcnkgYWxsIHN1YmplY3RzIHJlY29yZHMKcXVlcnkgc3ViamVjdHMgdmVyYj1HRVQgewogIGFwaV9ncm91cCA9ICJBcHBsaWNhdGlvbiBkYXRhIHBlcnNpc3RlbmNlIgoKICBpbnB1dCB7CiAgfQoKICBzdGFjayB7CiAgICBkYi5xdWVyeSBzdWJqZWN0cyB7CiAgICAgIHJldHVybiA9IHt0eXBlOiAibGlzdCJ9CiAgICB9IGFzICRzdWJqZWN0cwogIH0KCiAgcmVzcG9uc2UgPSAkc3ViamVjdHMKfQ=="
@@ -210,7 +210,7 @@
     "id": 3784599,
     "type": "api_endpoint",
     "path": "apis/application_data_persistence/3784599_subjects_POST.xs",
-    "status": "unchanged",
+    "status": "changed",
     "staged": false,
     "sha256": "aa497649199b8427b6d43e2aff81aef868512bb8708357153cb7901076e58377",
     "original": "Ly8gQWRkIHN1YmplY3RzIHJlY29yZApxdWVyeSBzdWJqZWN0cyB2ZXJiPVBPU1QgewogIGFwaV9ncm91cCA9ICJBcHBsaWNhdGlvbiBkYXRhIHBlcnNpc3RlbmNlIgoKICBpbnB1dCB7CiAgICBkYmxpbmsgewogICAgICB0YWJsZSA9ICJzdWJqZWN0cyIKICAgIH0KICB9CgogIHN0YWNrIHsKICAgIGRiLmFkZCBzdWJqZWN0cyB7CiAgICAgIGRhdGEgPSB7Y3JlYXRlZF9hdDogIm5vdyJ9CiAgICB9IGFzICRzdWJqZWN0cwogIH0KCiAgcmVzcG9uc2UgPSAkc3ViamVjdHMKfQ=="
@@ -219,7 +219,7 @@
     "id": 3784596,
     "type": "api_endpoint",
     "path": "apis/application_data_persistence/3784596_subjects_subjects_id_DELETE.xs",
-    "status": "unchanged",
+    "status": "changed",
     "staged": false,
     "sha256": "59df94311b8d85c26d60c307886a35aab17d23864fbf3ed9568331f4fb231b43",
     "original": "Ly8gRGVsZXRlIHN1YmplY3RzIHJlY29yZC4KcXVlcnkgInN1YmplY3RzL3tzdWJqZWN0c19pZH0iIHZlcmI9REVMRVRFIHsKICBhcGlfZ3JvdXAgPSAiQXBwbGljYXRpb24gZGF0YSBwZXJzaXN0ZW5jZSIKCiAgaW5wdXQgewogICAgaW50IHN1YmplY3RzX2lkPyBmaWx0ZXJzPW1pbjoxCiAgfQoKICBzdGFjayB7CiAgICBkYi5kZWwgc3ViamVjdHMgewogICAgICBmaWVsZF9uYW1lID0gImlkIgogICAgICBmaWVsZF92YWx1ZSA9ICRpbnB1dC5zdWJqZWN0c19pZAogICAgfQogIH0KCiAgcmVzcG9uc2UgPSBudWxsCn0="
@@ -228,7 +228,7 @@
     "id": 3784597,
     "type": "api_endpoint",
     "path": "apis/application_data_persistence/3784597_subjects_subjects_id_GET.xs",
-    "status": "unchanged",
+    "status": "changed",
     "staged": false,
     "sha256": "86a19b94eb9943d7c6b77399a0222a5ec9a40b8604184799705cc2b76c093307",
     "original": "Ly8gR2V0IHN1YmplY3RzIHJlY29yZApxdWVyeSAic3ViamVjdHMve3N1YmplY3RzX2lkfSIgdmVyYj1HRVQgewogIGFwaV9ncm91cCA9ICJBcHBsaWNhdGlvbiBkYXRhIHBlcnNpc3RlbmNlIgoKICBpbnB1dCB7CiAgICBpbnQgc3ViamVjdHNfaWQ/IGZpbHRlcnM9bWluOjEKICB9CgogIHN0YWNrIHsKICAgIGRiLmdldCBzdWJqZWN0cyB7CiAgICAgIGZpZWxkX25hbWUgPSAiaWQiCiAgICAgIGZpZWxkX3ZhbHVlID0gJGlucHV0LnN1YmplY3RzX2lkCiAgICB9IGFzICRzdWJqZWN0cwogIAogICAgcHJlY29uZGl0aW9uICgkc3ViamVjdHMgIT0gbnVsbCkgewogICAgICBlcnJvcl90eXBlID0gIm5vdGZvdW5kIgogICAgICBlcnJvciA9ICJOb3QgRm91bmQuIgogICAgfQogIH0KCiAgcmVzcG9uc2UgPSAkc3ViamVjdHMKfQ=="
@@ -237,7 +237,7 @@
     "id": 803536,
     "type": "table",
     "path": "tables/803536_subjects.xs",
-    "status": "unchanged",
+    "status": "changed",
     "staged": false,
     "sha256": "3e20a091b52a9996c8259940a7d5815c50162842598f168296412dedb633593e",
     "original": "dGFibGUgc3ViamVjdHMgewogIGF1dGggPSBmYWxzZQoKICBzY2hlbWEgewogICAgaW50IGlkCiAgICB0aW1lc3RhbXAgY3JlYXRlZF9hdD89bm93IHsKICAgICAgdmlzaWJpbGl0eSA9ICJwcml2YXRlIgogICAgfQogIAogICAgdGV4dCBuYW1lPyBmaWx0ZXJzPXRyaW0KICAgIHRleHQgZGVzY3JpcHRpb24/IGZpbHRlcnM9dHJpbQogICAgaW50IHVzZXJfaWQ/IHsKICAgICAgdGFibGUgPSAidXNlciIKICAgIH0KICB9CgogIGluZGV4ID0gWwogICAge3R5cGU6ICJwcmltYXJ5IiwgZmllbGQ6IFt7bmFtZTogImlkIn1dfQogICAge3R5cGU6ICJidHJlZSIsIGZpZWxkOiBbe25hbWU6ICJjcmVhdGVkX2F0Iiwgb3A6ICJkZXNjIn1dfQogIF0KfQ=="
