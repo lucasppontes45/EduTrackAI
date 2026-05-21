@@ -1,0 +1,5 @@
+- [ ] Implementar o endpoint `POST /subjects` para criar uma nova disciplina.
+- [ ] Implementar o endpoint `GET /subjects` para listar as disciplinas do usuário.
+- [ ] Implementar o endpoint `GET /subjects/{id}` para buscar uma disciplina específica.
+- [ ] Implementar o endpoint `PATCH /subjects/{id}` para atualizar uma disciplina.
+- [ ] Implementar o endpoint `DELETE /subjects/{id}` para excluir uma disciplina.

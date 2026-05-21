@@ -20,11 +20,11 @@
   {
     "id": 594364,
     "path": "tables/594364_status_cliente.xs",
-    "status": "changed",
+    "status": "unchanged",
     "type": "table",
     "staged": false,
-    "original": "Ly8gU3RhdHVzIHBvc3NpdmVpcyBkb3MgY2xpZW50ZXMKdGFibGUgU3RhdHVzX0NsaWVudGUgewogIGF1dGggPSBmYWxzZQoKICBzY2hlbWEgewogICAgaW50IGlkCiAgICB0aW1lc3RhbXAgY3JlYXRlZF9hdD89bm93IHsKICAgICAgdmlzaWJpbGl0eSA9ICJwcml2YXRlIgogICAgfQogIAogICAgdGV4dCBTdGF0dXM/IGZpbHRlcnM9dHJpbQogIH0KCiAgaW5kZXggPSBbCiAgICB7dHlwZTogInByaW1hcnkiLCBmaWVsZDogW3tuYW1lOiAiaWQifV19CiAgICB7dHlwZTogImJ0cmVlIiwgZmllbGQ6IFt7bmFtZTogImNyZWF0ZWRfYXQiLCBvcDogImRlc2MifV19CiAgXQoKICB0YWdzID0gWwogICAgInByb2pldG8iCiAgICAibW9kdWxvIGRlIGNhZGFzdHJvIGRvIGNsaWVudGVzIgogICAgInRhYmVsYSBkZSBkb21pbmlvIgogIF0KfQ==",
-    "sha256": "167e8603769ba7ff1a3856eaf467ee88dfa86604c9d04d8f7380ce68931ff272"
+    "original": "Ly8gU3RhdHVzIHBvc3NpdmVpcyBkb3MgY2xpZW50ZXMKdGFibGUgU3RhdHVzX0NsaWVudGUgewogIGF1dGggPSBmYWxzZQoKICBzY2hlbWEgewogICAgaW50IGlkCiAgICB0aW1lc3RhbXAgY3JlYXRlZF9hdD89bm93CiAgICB0ZXh0IFN0YXR1cz8gZmlsdGVycz10cmltCiAgfQoKICBpbmRleCA9IFsKICAgIHt0eXBlOiAicHJpbWFyeSIsIGZpZWxkOiBbe25hbWU6ICJpZCJ9XX0KICAgIHt0eXBlOiAiYnRyZWUiLCBmaWVsZDogW3tuYW1lOiAiY3JlYXRlZF9hdCIsIG9wOiAiZGVzYyJ9XX0KICBdCgogIHRhZ3MgPSBbCiAgICAicHJvamV0byIKICAgICJtb2R1bG8gZGUgY2FkYXN0cm8gZG8gY2xpZW50ZXMiCiAgICAidGFiZWxhIGRlIGRvbWluaW8iCiAgXQp9",
+    "sha256": "9a6b693a1822a1e557ba5b1c898682abf3dbeefb9f30f6e0f69f181c7fed938a"
   },
   {
     "id": 595702,
@@ -250,5 +250,40 @@
     "staged": false,
     "sha256": "25bc82a9f4144111be19c43dac422a9b0b0b47c72e7526f7a5d4d4e585c758e8",
     "original": "dGFibGUgYWNhZGVtaWNfdGFza3MgewogIGF1dGggPSBmYWxzZQoKICBzY2hlbWEgewogICAgaW50IGlkCiAgICB0aW1lc3RhbXAgY3JlYXRlZF9hdD89bm93IHsKICAgICAgdmlzaWJpbGl0eSA9ICJwcml2YXRlIgogICAgfQogIAogICAgdGV4dCB0aXRsZT8gZmlsdGVycz10cmltCiAgICB0ZXh0IGRlc2NyaXB0aW9uPyBmaWx0ZXJzPXRyaW0KICAgIGRhdGUgZHVlX2RhdGU/CiAgICB0ZXh0IHN0YXR1cz8gZmlsdGVycz10cmltCiAgICBpbnQgc3ViamVjdF9pZD8gewogICAgICB0YWJsZSA9ICJzdWJqZWN0cyIKICAgIH0KICB9CgogIGluZGV4ID0gWwogICAge3R5cGU6ICJwcmltYXJ5IiwgZmllbGQ6IFt7bmFtZTogImlkIn1dfQogICAge3R5cGU6ICJidHJlZSIsIGZpZWxkOiBbe25hbWU6ICJjcmVhdGVkX2F0Iiwgb3A6ICJkZXNjIn1dfQogIF0KfQ=="
+  },
+  {
+    "id": 0,
+    "path": "tables/delete.xs",
+    "status": "new",
+    "type": "table",
+    "staged": false
+  },
+  {
+    "id": 0,
+    "path": "tables/get.xs",
+    "status": "new",
+    "type": "table",
+    "staged": false
+  },
+  {
+    "id": 0,
+    "path": "tables/get_by_id.xs",
+    "status": "new",
+    "type": "table",
+    "staged": false
+  },
+  {
+    "id": 0,
+    "path": "tables/patch.xs",
+    "status": "new",
+    "type": "table",
+    "staged": false
+  },
+  {
+    "id": 0,
+    "path": "tables/post.xs",
+    "status": "new",
+    "type": "table",
+    "staged": false
   }
 ]
