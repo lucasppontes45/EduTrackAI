@@ -1,0 +1,20 @@
+[
+  {
+    "titulo": "Estudar Python",
+    "disciplina": "Python",
+    "prazo": "2026-04-20",
+    "status": "Concluída"
+  },
+  {
+    "titulo": "Finalizar CRUD",
+    "disciplina": "Innovation Lab",
+    "prazo": "2026-05-22",
+    "status": "Concluída"
+  },
+  {
+    "titulo": "Projeto",
+    "disciplina": "Engenharia de dados",
+    "prazo": "2026-05-27",
+    "status": "Concluída"
+  }
+]
